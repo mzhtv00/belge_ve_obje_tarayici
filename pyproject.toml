@@ -17,7 +17,7 @@ dependencies = [
 [project.optional-dependencies]
 tesseract = ["pytesseract>=0.3.10"]
 easyocr = ["easyocr>=1.7"]
-photogrammetry = ["open3d>=0.18", "trimesh>=4.0"]
+photogrammetry = ["open3d>=0.18", "scipy>=1.10", "trimesh>=4.0"]
 test = ["pytest>=8"]
 
 [project.scripts]
